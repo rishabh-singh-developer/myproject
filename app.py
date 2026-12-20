@@ -1,4 +1,4 @@
-print("Hello from Master")
+print("Master Version 2")
 print("This is my first project")
 print("Practicing git to upskilling")
 print("This is a feature branch")
